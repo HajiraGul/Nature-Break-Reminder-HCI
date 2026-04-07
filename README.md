@@ -19,11 +19,7 @@ The application promotes relaxation, reduces eye strain, and improves productivi
 
 A short demonstration of the Android application is provided below:
 
-> 📌 *Click the video file below to watch the app demo*
-
-- 📹 `app-demo.mp4`
-
-*(Make sure to upload your video file in the repository root or inside a `/demo` folder)*
+[📹 Click here to watch the app demo](app-demo.mp4)
 
 ---
 

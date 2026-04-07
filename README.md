@@ -19,7 +19,7 @@ The application promotes relaxation, reduces eye strain, and improves productivi
 
 See the accompanying video for a visual demonstration of the application:
 
-![App Demo](https://github.com/user-attachments/assets/45244196-091a-4304-8045-2e5159f7b514)
+### ▶️[App Demo](https://github.com/user-attachments/assets/45244196-091a-4304-8045-2e5159f7b514)
 
 ---
 

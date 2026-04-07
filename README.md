@@ -19,7 +19,7 @@ The application promotes relaxation, reduces eye strain, and improves productivi
 
 A short demonstration of the Android application is provided below:
 
-[📹 Click here to watch the app demo](app-demo.mp4)
+[📹 Click here to watch the app demo](https://github.com/HajiraGul/Nature-Break-Reminder-HCI/raw/refs/heads/master/app-demo.mp4)
 
 ---
 
